@@ -1,0 +1,33 @@
+
+Deportista 
+    Id
+    name
+    birth
+    height
+    weight
+    status
+    position
+    pbs
+
+Entrenamiento 
+    Id
+    name
+    training_date
+    tr_aproach
+    duration
+    load
+    obs
+
+Partido 
+    date 
+    rival
+    owngoal
+    opgoal
+    obs
+
+
+
+
+
+
+Asistencia
